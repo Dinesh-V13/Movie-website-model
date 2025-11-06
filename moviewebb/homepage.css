@@ -1,0 +1,54 @@
+body{
+  font-family: sans-serif;
+  height: 100%;
+  background: #2d2e37;
+
+}
+.navbar-text{
+  font-size: 30px;
+  font-weight: bold;
+}
+.navbar li{
+  padding: 0 40px;
+}
+.nav-item a{
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+
+}
+.navbar span{
+  font-size: 25px;
+}
+.nav-item a:hover{
+  color: orange;
+  border-bottom: 2px solid orange;
+}
+
+.navbar-brand img{
+  height: 80px;
+
+}
+.container-fluid{
+  background-image: url(hi.jpeg);
+  height: 50vh;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+  border: 2px solid grey;
+  --body-color: #1e1e2a;
+}
+.container-fluid h1{
+  color: #1e1e2a;
+}
+
+
+
+.page-footer{
+  background-color: black;
+  color: white;
+}
+.col a{
+  text-align: center;
+}

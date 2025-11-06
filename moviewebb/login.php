@@ -1,0 +1,29 @@
+<?php
+session_start();
+
+ ?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="landing.css">
+    <title>Nebula flick</title>
+</head>
+<body>
+    <header class="showcase">
+        <div class="showcase-top">
+            <img src="logo.png" alt="nebula flick Logo">
+            <a href="user-login.php" class="btn btn-rounded">Sign In</a>
+        </div>
+        <div class="showcase-content">
+            <h1>Unlimited movies, TV shows and more.</h1>
+            <h3>All of movies, starting at just ₹ 199.</h3>
+            <p>Ready to watch? Enter your email to create or restart your membership.</p>
+            <input type="email" name="email" id="mail" placeholder="Email address">
+            <a href="test.php" class="btn btn-lg">GET STARTED ></a>
+        </div>
+    </header>
+</body>
+</html>
